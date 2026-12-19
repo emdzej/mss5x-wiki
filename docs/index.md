@@ -1,7 +1,7 @@
 ---
 layout: home
 hero:
-  name: MSS54 Wiki
+  name: MSS5x Wiki
   text: BMW M engine DMEs
   tagline: "MSS52, MSS54 and MSS54HP (M3 CSL included): how the two processors are laid out, what BMW's flash files contain, how both checksums work and how the DME is programmed over DS2."
   actions:

@@ -1,4 +1,4 @@
-# MSS54 Wiki
+# MSS5x Wiki
 
 Documentation for the BMW **MSS52**, **MSS54** and **MSS54HP** (M3 CSL included) engine DMEs: memory layout, BMW
 file formats, both checksums and DS2 programming. Stock DMEs and stock BMW software only.

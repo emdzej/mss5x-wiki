@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: 'MSS54 Wiki',
+  title: 'MSS5x Wiki',
   description: 'BMW MSS52 / MSS54 / MSS54HP (S62, S54, M3 CSL) DME: memory layout, file formats, checksums, DS2 programming',
   lang: 'en-US',
   cleanUrls: true,
@@ -40,9 +40,9 @@ export default defineConfig({
         ],
       },
     ],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/emdzej/mss54-wiki' }],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/emdzej/mss5x-wiki' }],
     search: { provider: 'local' },
-    editLink: { pattern: 'https://github.com/emdzej/mss54-wiki/edit/main/docs/:path' },
+    editLink: { pattern: 'https://github.com/emdzej/mss5x-wiki/edit/main/docs/:path' },
     footer: {
       message: 'Not affiliated with BMW or Siemens.',
       copyright: 'Designed and built in Poland by <a href="https://emdzej.pl">Michał Jaskólski</a>',
