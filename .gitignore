@@ -1,0 +1,9 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+# No firmware in this repository
+*.bin
+*.0pa
+*.0da
+*.0PA
+*.0DA
